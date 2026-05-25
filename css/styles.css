@@ -242,10 +242,12 @@ h3 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 10px;
   padding: 15px 22px;
   border-radius: 999px;
   font-weight: 800;
   line-height: 1;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.16);
 }
 
 .btn-primary {
@@ -260,8 +262,22 @@ h3 {
 }
 
 .btn-max {
-  color: #07111f;
-  background: #55c6ff;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: linear-gradient(135deg, #00a5ff, #006cff);
+}
+
+.btn-icon {
+  width: 26px;
+  height: 26px;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: #006cff;
+  background: #fff;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 800;
 }
 
 .hero-stats {
