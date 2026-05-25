@@ -263,21 +263,8 @@ h3 {
 
 .btn-max {
   color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background: linear-gradient(135deg, #00a5ff, #006cff);
-}
-
-.btn-icon {
-  width: 26px;
-  height: 26px;
-  display: inline-grid;
-  place-items: center;
-  flex: 0 0 auto;
-  color: #006cff;
-  background: #fff;
-  border-radius: 50%;
-  font-size: 15px;
-  font-weight: 800;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.07);
 }
 
 .hero-stats {
